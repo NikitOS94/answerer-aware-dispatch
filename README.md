@@ -25,16 +25,16 @@ Related code by the author:
 
 ## Preliminary result
 
-Six hours of the archive (1 December 2026, about 7 a.m. to 1 p.m. Pacific, 196 trip-update snapshots), scheduled connections between different routes at the same stop, 3 to 10 minutes apart, with 1 minute of slack:
+24 hours of the archive (1 December 2026, 7 a.m. Pacific, to 2 December, 7 a.m.; 716 trip-update snapshots, no gap longer than 5 minutes), scheduled connections between different routes at the same stop, 3 to 10 minutes apart, with 1 minute of slack:
 
 | Measure | Value |
 |---|---|
-| Connections judged | 75,017 |
-| Missed | 13.1% (9.9% with no slack, 17.4% with 2 minutes) |
-| Misses that still looked feasible when the first bus set out | 63% |
-| Median notice before the second bus was due, once the feed showed the miss | 8.9 minutes |
+| Connections judged | 186,395 |
+| Missed | 14.4% (11.1% with no slack, 18.6% with 2 minutes) |
+| Misses that still looked feasible when the first bus set out | 61% (60–61% across slack settings) |
+| Median notice before the second bus was due, once the feed showed the miss | 10.4 minutes |
 
-These are counts from predictions in a public feed, not observed passenger transfers; a longer archive will replace them.
+An earlier six-hour run (1 December, 7 a.m. to 1 p.m.) gave 13.1%, 63% and 8.9 minutes. These are counts from predictions in a public feed, not observed passenger transfers; a longer archive will replace them.
 
 ## Why transit feeds
 
