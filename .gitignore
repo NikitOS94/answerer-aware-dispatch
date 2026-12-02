@@ -1,0 +1,6 @@
+data/
+static/
+*.log
+launchd.err
+results*.json
+__pycache__/
